@@ -13,7 +13,7 @@
 		"Cloudflare R2",
 		"Flysystem"
 	],
-	"homepage": "https://b13.com",
+	"homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=typo3-s3-driver",
 	"authors": [
 		{
 			"name": "b13 GmbH",
@@ -24,7 +24,8 @@
 	],
 	"support": {
 		"issues": "https://github.com/b13/typo3-s3-driver/issues",
-		"source": "https://github.com/b13/typo3-s3-driver"
+		"source": "https://github.com/b13/typo3-s3-driver",
+		"docs": "https://github.com/b13/typo3-s3-driver#readme"
 	},
 	"require": {
 		"php": "^8.5",
